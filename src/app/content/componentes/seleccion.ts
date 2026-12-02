@@ -21,7 +21,7 @@ export const seleccion: ComponentDoc = {
       </fieldset>
     `) },
     { title: 'Interruptor', previewClass: 'p-6', html: dedent(`
-      <label class="label gap-3 text-base-content">
+      <label class="label gap-3 whitespace-normal text-base-content">
         <input type="checkbox" role="switch" class="toggle toggle-primary" checked />
         Recibir avisos de nuevos cursos
       </label>

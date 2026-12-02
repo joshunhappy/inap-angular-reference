@@ -73,7 +73,7 @@ export const filterTag = (label: string, value: string, extra = 'h-9') =>
  * miden 44 px); desde 1024 px se envuelve.
  */
 export const activeFilters = (tags: [string, string][]) => tags.length === 0 ? '' : dedent(`
-  <div role="group" aria-label="Filtros activos" class="-mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 lg:pb-0">
+  <div role="group" aria-label="Filtros activos" class="relative -mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0 lg:pb-0">
     ${tags.map(([label, value]) => filterTag(label, value, 'h-11 lg:h-9')).join('\n    ')}
     <button type="button" data-limpiar class="inline-flex h-11 shrink-0 items-center rounded-sm px-2 text-sm font-medium text-primary-text underline hover:no-underline lg:h-9"><span class="lg:hidden">Limpiar</span><span class="hidden lg:inline">Limpiar filtros</span></button>
   </div>

@@ -36,7 +36,7 @@ import { DocPage } from '../../ui/doc-page/doc-page';
         <li>Al cambiar de ruta, el foco pasa a <code>&lt;main&gt;</code> y el título de la pestaña cambia.</li>
       </ul>
 
-      <h2 id="contenido">Imágenes, íconos y enlaces</h2>
+      <h2 id="imagenes-iconos-enlaces">Imágenes, íconos y enlaces</h2>
       <ul>
         <li>Imágenes con <code>alt</code> que describe; <code>alt=""</code> si son decorativas o el texto de al lado ya lo dice.</li>
         <li>Botones de solo ícono con <code>aria-label</code>.</li>

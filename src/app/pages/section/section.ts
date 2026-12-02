@@ -13,6 +13,7 @@ import { StatusBadge } from '../../ui/status-badge/status-badge';
     @if (data(); as s) {
       <inap-page-header [title]="s.title" [description]="s.description" [crumbs]="[{ label: 'Inicio', link: '/' }]" />
       @for (g of s.groups; track $index) {
+        <!-- Sin etiqueta de grupo, las tarjetas son H2: no se salta del H1 al H3. -->
         <section class="mb-12" [attr.aria-label]="g.label ?? s.title">
           @if (g.label) {
             <h2 class="mb-4 text-xl font-bold">{{ g.label }}</h2>
@@ -21,9 +22,11 @@ import { StatusBadge } from '../../ui/status-badge/status-badge';
             @for (p of g.pages; track p.slug) {
               <li class="relative flex flex-col gap-2 rounded-box border border-base-300 bg-base-2 p-5 transition-colors hover:border-base-border">
                 <div class="flex items-start justify-between gap-3">
-                  <h3 class="font-semibold">
-                    <a [routerLink]="'/' + s.slug + '/' + p.slug" class="after:absolute after:inset-0 after:rounded-box">{{ p.title }}</a>
-                  </h3>
+                  @if (g.label) {
+                    <h3 class="font-semibold"><a [routerLink]="'/' + s.slug + '/' + p.slug" class="after:absolute after:inset-0 after:rounded-box">{{ p.title }}</a></h3>
+                  } @else {
+                    <h2 class="font-semibold"><a [routerLink]="'/' + s.slug + '/' + p.slug" class="after:absolute after:inset-0 after:rounded-box">{{ p.title }}</a></h2>
+                  }
                   <inap-status-badge [status]="p.status" />
                 </div>
                 <p class="text-sm text-neutral-text">{{ p.description }}</p>

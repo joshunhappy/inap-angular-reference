@@ -67,7 +67,7 @@ Estado de cada punto:
 - **Menú principal:** el encabezado (logo y cerrar) queda fijo arriba y el pie (Modo oscuro y la fila de cuenta) queda fijo abajo. Solo la lista del medio se desplaza. La lista lleva un relleno inferior igual a la altura del pie, para que al llegar al final ninguna opción quede detrás del pie.
 **Barra y menú en celular, sin sesión iniciada** (Decidido)
 
-- La barra muestra la lupa, el botón **«Regístrate»** y el menú. Es el patrón de la mayoría de sitios y deja a la vista la acción principal para un usuario nuevo.
+- La barra muestra la lupa, el botón **«Regístrate»** y el menú. Es el patrón de la mayoría de sitios y deja a la vista la acción principal para un usuario nuevo. En pantallas de menos de 360 px no cabe (a 320 px la página se desplazaría de lado): la barra muestra solo la lupa y el menú, y «Regístrate» queda en el pie del menú. Aplica a Angular y WordPress (`max-[359px]:hidden`).
 - En el menú principal, «Iniciar sesión» y «Regístrate» van en el pie fijo, con el mismo comportamiento de encabezado y pie fijos que con sesión iniciada.
 
 **«Mi cuenta» con sesión iniciada**

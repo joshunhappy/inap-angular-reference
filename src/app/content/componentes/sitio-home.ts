@@ -313,6 +313,7 @@ export const selectorDeAudiencia: ComponentDoc = {
     {
       title: 'Large',
       description: 'En el hero de escritorio.',
+      previewClass: 'overflow-x-auto p-6',
       html: audienceToggle('audiencia-c', 'large'),
     },
   ],

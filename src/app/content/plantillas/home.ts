@@ -104,7 +104,7 @@ const chip = ([label, pressed]: [string, boolean]) =>
   `<button type="button" aria-pressed="${pressed}" class="group inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full border border-base-border px-4 text-sm font-medium text-base-content transition-colors hover:border-base-content hover:bg-base-content/10 aria-pressed:border-secondary aria-pressed:bg-secondary aria-pressed:text-secondary-content md:h-9"><span class="hidden group-aria-pressed:inline">${icon('check', 16)}</span>${label}</button>`;
 
 /** En celular, fila con desplazamiento horizontal de borde a borde (las tarjetas asoman). */
-const SCROLL_ROW = '-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 scroll-px-4 [scrollbar-width:none]';
+const SCROLL_ROW = 'relative -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 scroll-px-4 [scrollbar-width:none]';
 
 const featured = () => dedent(`
   <section aria-labelledby="home-destacados" class="${SECTION}">

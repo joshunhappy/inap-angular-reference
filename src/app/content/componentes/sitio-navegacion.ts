@@ -135,7 +135,8 @@ export const navbarMobile = (p: string, platform: Platform, signedIn = false, s:
   const search = iconButton('search', 'Buscar', ` aria-haspopup="dialog" aria-controls="${p}-buscar"`);
   const menu = iconButton('menu', 'Menú', ` aria-haspopup="dialog" aria-controls="${p}-menu"`);
   const account = `<button type="button" class="btn btn-ghost btn-circle size-11 ${FOCUS}" aria-label="Mi cuenta" aria-haspopup="dialog" aria-controls="${p}-cuenta">${AVATAR}</button>`;
-  const register = `<a href="${s.register ?? '#'}" class="btn btn-primary${platform === 'angular' ? ' btn-lg' : ''}">Regístrate</a>`;
+  // Menos de 360 px: no cabe en la barra (reflujo a 320 px). Sigue en el pie del menú.
+  const register = `<a href="${s.register ?? '#'}" class="btn btn-primary${platform === 'angular' ? ' btn-lg' : ''} max-[359px]:hidden">Regístrate</a>`;
   const actions = signedIn ? [search, account, menu] : [search, menu, register];
   return dedent(`
     <header class="flex h-21 items-center justify-between border-b border-base-content/10 bg-base-100 pr-2 pl-4">
@@ -149,7 +150,7 @@ export const navbarMobile = (p: string, platform: Platform, signedIn = false, s:
 
 /** Escritorio a 1280 px, mostrado al 82 % para que quepa en la vista previa (solo la vista previa). */
 const DESKTOP_PREVIEW = 'overflow-x-auto bg-surface-subtle p-0 [&>*]:w-[1280px] [&>*]:[zoom:0.82]';
-const MOBILE_PREVIEW = 'flex justify-center bg-surface-subtle p-6 [&>*]:w-full [&>*]:max-w-[390px]';
+const MOBILE_PREVIEW = 'flex justify-center bg-surface-subtle p-6 max-sm:px-0 [&>*]:w-full [&>*]:max-w-[390px]';
 
 export const barraDeNavegacion: ComponentDoc = {
   figmaNode: '62-138',

@@ -394,7 +394,7 @@ export const barraDeAdministracion: ComponentDoc = {
   examples: [
     {
       title: 'Escritorio',
-      previewClass: 'p-6',
+      previewClass: 'overflow-x-auto p-6',
       html: adminBarDesktop(),
     },
     {

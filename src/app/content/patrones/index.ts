@@ -220,7 +220,7 @@ const anclas: PatternDoc = {
         previewClass: 'p-6',
         html: dedent(`
           <nav aria-label="Secciones del curso">
-            <ul class="flex gap-5 overflow-x-auto border-b border-base-content/10 lg:gap-6">
+            <ul class="relative flex gap-5 overflow-x-auto border-b border-base-content/10 lg:gap-6">
               ${[['informacion', 'Información'], ['programa', 'Programa'], ['docente', 'Docente'], ['preguntas', 'Preguntas']]
                 .map(([id, label], i) => `<li class="shrink-0"><a href="#${id}"${i === 1 ? ' aria-current="location"' : ''} class="-mb-px flex min-h-11 items-center border-b-3 border-transparent px-1 pt-3.5 pb-3 text-sm font-semibold whitespace-nowrap text-neutral-text hover:text-base-content aria-[current=location]:border-primary-text aria-[current=location]:text-primary-text">${label}</a></li>`)
                 .join('\n      ')}
@@ -241,7 +241,7 @@ const anclas: PatternDoc = {
           language: 'HTML',
           code: dedent(`
             <nav aria-label="Secciones del curso" class="sticky top-0 z-20 bg-base-100">
-              <ul class="flex gap-6 overflow-x-auto border-b border-base-content/10">
+              <ul class="relative flex gap-6 overflow-x-auto border-b border-base-content/10">
                 @for (s of sections; track s.id) {
                   <li>
                     <a [routerLink]="[]" [fragment]="s.id"

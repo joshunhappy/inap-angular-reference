@@ -33,7 +33,8 @@ import { initCarouselDemo } from './carousel-demo';
                     [class.btn-ghost]="theme() !== 'dark'" [attr.aria-pressed]="theme() === 'dark'" (click)="theme.set('dark')">Oscuro</button>
           </div>
         </div>
-        <div #preview [attr.data-theme]="theme()" class="bg-base-100 text-base-content" [class]="previewClass()"
+        <!-- relative: el texto sr-only (absoluto) queda dentro de la vista previa que se desplaza, sin ensanchar la página. -->
+        <div #preview [attr.data-theme]="theme()" class="relative bg-base-100 text-base-content" [class]="previewClass()"
              [innerHTML]="safeHtml()"></div>
       </div>
       <inap-code-block [code]="html()" language="HTML" [flatTop]="true" />

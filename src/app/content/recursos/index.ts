@@ -73,6 +73,16 @@ const descargas: PatternDoc = {
 /** Semanas, de la más reciente a la más antigua. Agregar una línea con cada cambio publicado. */
 const CHANGES: { id: string; week: string; items: string[] }[] = [
   {
+    id: 'semana-30-nov',
+    week: 'Semana del 30 de noviembre al 4 de diciembre de 2026',
+    items: [
+      '<strong>Revisión de todo el sitio:</strong> contraste, teclado, títulos, enlaces y ancho de 320 px en todas las páginas.',
+      '<strong>Barra en celular sin sesión:</strong> en pantallas de menos de 360 px, «Regístrate» queda solo en el pie del menú (Angular y WordPress).',
+      '<strong>Filas con desplazamiento horizontal</strong> (filtros activos, tabs, cursos destacados): llevan <code>relative</code> para que el texto <code>sr-only</code> no ensanche la página. Agregado a la revisión antes de entregar.',
+      '<strong>Enlace para saltar al contenido:</strong> ya no lleva al inicio del sitio desde las demás páginas.',
+    ],
+  },
+  {
     id: 'semana-23-nov',
     week: 'Semana del 23 al 27 de noviembre de 2026',
     items: [

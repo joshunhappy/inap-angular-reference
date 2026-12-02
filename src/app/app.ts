@@ -15,7 +15,7 @@ import { SiteNav } from './layout/site-nav';
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [RouterOutlet, SiteHeader, SiteNav, SiteFooter, MenuDialog, SearchDialog],
   templateUrl: './app.html',
-  host: { class: 'flex min-h-dvh flex-col', '(document:keydown)': 'onShortcut($event)' },
+  host: { class: 'flex min-h-dvh flex-col', '(document:keydown)': 'onShortcut($event)', '(document:click)': 'onHashLink($event)' },
 })
 export class App {
   private readonly router = inject(Router);
@@ -52,6 +52,25 @@ export class App {
     afterNextRender(() => {
       if (/Mac|iPhone|iPad/.test(navigator.platform)) this.shortcut.set('⌘ K');
     });
+  }
+
+  /**
+   * Con <base href="/">, un enlace «#id» iría al inicio del sitio. Se queda en la página:
+   * desplaza hasta el destino, lo enfoca y actualiza el fragmento de la URL.
+   * Los ejemplos (inap-example) manejan sus propios enlaces y cancelan el evento antes.
+   */
+  protected onHashLink(e: MouseEvent): void {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const link = e.target instanceof Element ? e.target.closest<HTMLAnchorElement>('a[href^="#"]') : null;
+    const id = link?.getAttribute('href')?.slice(1);
+    if (!link || !id) return;
+    const target = this.doc.getElementById(decodeURIComponent(id));
+    if (!target) return;
+    e.preventDefault();
+    if (!target.matches('a[href], button, input, select, textarea, [tabindex]')) target.setAttribute('tabindex', '-1');
+    target.scrollIntoView();
+    target.focus({ preventScroll: true });
+    history.replaceState(history.state, '', location.pathname + location.search + '#' + id);
   }
 
   protected onShortcut(e: KeyboardEvent): void {

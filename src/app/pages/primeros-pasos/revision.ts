@@ -70,7 +70,7 @@ export class RevisionPage {
       title: 'Celular y zoom',
       items: [
         'Áreas táctiles de 44 px en celular; botones btn-lg.',
-        'Al 200 % de zoom y a 320 px de ancho no hay desplazamiento horizontal.',
+        'Al 200 % de zoom y a 320 px de ancho no hay desplazamiento horizontal. Las filas con overflow-x-auto llevan relative, para que el texto sr-only no se salga.',
       ],
     },
     {

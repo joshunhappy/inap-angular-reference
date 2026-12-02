@@ -80,7 +80,7 @@ const SECTIONS: [string, string][] = [['informacion', 'Información'], ['program
 /** Enlaces de ancla con scroll spy (no son pestañas ARIA). Fijos arriba al desplazar. */
 const sectionNav = () => dedent(`
   <nav aria-label="Secciones del curso" class="sticky top-0 z-20 -mx-4 self-start bg-base-100 px-4 lg:col-start-1 lg:mx-0 lg:px-0">
-    <ul class="flex gap-5 overflow-x-auto border-b border-base-content/10 [scrollbar-width:none] lg:gap-6">
+    <ul class="relative flex gap-5 overflow-x-auto border-b border-base-content/10 [scrollbar-width:none] lg:gap-6">
       ${SECTIONS.map(([id, label], i) => `<li class="shrink-0"><a href="#${id}" data-seccion="${id}"${i === 0 ? ' aria-current="location"' : ''} class="-mb-px flex min-h-11 items-center border-b-3 border-transparent px-1 pt-3.5 pb-3 text-sm font-semibold whitespace-nowrap text-neutral-text hover:text-base-content aria-[current=location]:border-primary-text aria-[current=location]:text-primary-text">${label}</a></li>`).join('\n      ')}
     </ul>
   </nav>
@@ -189,7 +189,7 @@ const related = () => dedent(`
   <section aria-labelledby="relacionados" class="bg-surface-subtle py-12 md:py-20">
     <div class="${WRAP} flex flex-col gap-6 md:gap-8">
       ${ind(sectionHeader('Cursos relacionados', 'Otros cursos que complementan tu formación en gestión pública.').replace('<h2', '<h2 id="relacionados"'), 6)}
-      <ul class="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 scroll-px-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:gap-6 md:px-0">
+      <ul class="relative -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 scroll-px-4 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:gap-6 md:px-0">
         ${RELATED.map(([img, badge, title, area, weeks]) => `<li class="w-70.5 shrink-0 snap-start md:w-auto">\n          ${ind(courseCard(thumbPhoto(badge, img), title, area, weeks), 10)}\n        </li>`).join('\n        ')}
       </ul>
     </div>

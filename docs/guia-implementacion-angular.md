@@ -511,7 +511,7 @@ provideRouter(routes, withInMemoryScrolling({ anchorScrolling: 'enabled', scroll
 
 ```html
 <nav aria-label="Secciones del curso" class="sticky top-0 z-20 bg-base-100">
-  <ul class="flex gap-6 overflow-x-auto border-b border-base-content/10">
+  <ul class="relative flex gap-6 overflow-x-auto border-b border-base-content/10">
     @for (s of secciones; track s.id) {
       <li>
         <a [routerLink]="[]" [fragment]="s.id"
@@ -553,7 +553,7 @@ Menú móvil, «Mi cuenta», búsqueda móvil y filtros del catálogo usan `<dia
 - [ ] Áreas táctiles de 44 px en celular; botones `btn-lg`.
 - [ ] Botones de solo ícono con `aria-label`. Imágenes con `alt` correcto (vacío si son decorativas).
 - [ ] Con `prefers-reduced-motion: reduce` no hay animaciones automáticas.
-- [ ] Zoom al 200 % y ancho de 320 px sin scroll horizontal.
+- [ ] Zoom al 200 % y ancho de 320 px sin scroll horizontal. Las filas con `overflow-x-auto` llevan `relative`: sin él, el texto `sr-only` de adentro se sale de la fila y ensancha la página.
 - [ ] Sin errores en la auditoría de accesibilidad de Lighthouse o axe DevTools.
 - [ ] El contenido provisional está marcado; ninguna lista de áreas o tipos está fija en el código.
 
