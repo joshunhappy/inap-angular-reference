@@ -30,6 +30,7 @@ const vozYTono: PatternDoc = {
       html: `<ul>
         <li><strong>Tú en toda la interfaz:</strong> «¿Qué quieres aprender hoy?», «Revisa tus datos». En el camino para instituciones, la persona sigue siendo tú: «¿Qué necesita aprender tu equipo?».</li>
         <li><strong>No mezclar tú y usted</strong> en la misma pantalla ni en el mismo flujo. Los textos de normas o documentos oficiales que se citan conservan su redacción.</li>
+        <li><strong>Sin marcar género</strong> cuando el texto habla de la persona: «Inscripción confirmada», no «Estás inscrito»; «Te damos la bienvenida», no «Bienvenido».</li>
         <li><strong>Palabras de Guatemala:</strong> celular, DPI, correo, municipio, departamento.</li>
         <li><strong>Formatos:</strong> fechas DD/MM/AAAA (27/08/2026), hora de 24 horas (23:59), precios en quetzales con dos decimales (Q200.00).</li>
       </ul>`,

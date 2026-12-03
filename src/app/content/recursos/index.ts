@@ -80,6 +80,7 @@ const CHANGES: { id: string; week: string; items: string[] }[] = [
       '<strong>Barra en celular sin sesión:</strong> en pantallas de menos de 360 px, «Regístrate» queda solo en el pie del menú (Angular y WordPress).',
       '<strong>Filas con desplazamiento horizontal</strong> (filtros activos, tabs, cursos destacados): llevan <code>relative</code> para que el texto <code>sr-only</code> no ensanche la página. Agregado a la revisión antes de entregar.',
       '<strong>Enlace para saltar al contenido:</strong> ya no lleva al inicio del sitio desde las demás páginas.',
+      '<strong>Contenido:</strong> textos sin marcar género; el estado Inscrito dice «Inscripción confirmada» en la tarjeta y «Ya tienes tu cupo» en la barra del celular.',
       '<strong>Entrega a DTI:</strong> guía para compilar, publicar y actualizar este sitio (<code>docs/entrega-dti.md</code>). El sitio funciona también dentro de una carpeta del dominio.',
     ],
   },
