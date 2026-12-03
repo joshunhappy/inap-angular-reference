@@ -10,6 +10,7 @@ Sitio de referencia del sistema de diseño del INAP (Instituto Nacional de Admin
 
 - [Guía de implementación en Angular + daisyUI](docs/guia-implementacion-angular.md)
 - [Consideraciones de desarrollo (Angular y WordPress)](docs/consideraciones-desarrollo.md)
+- [Entrega a DTI: compilar, publicar y actualizar este sitio](docs/entrega-dti.md)
 
 ## Requisitos
 

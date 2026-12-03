@@ -62,7 +62,7 @@ export const boton: ComponentDoc = {
     ['btn-outline', 'Estilo contorno.'],
     ['btn-soft', 'Estilo suave.'],
     ['btn-ghost', 'Sin fondo ni borde.'],
-    ['btn-xs … btn-xl', 'Tamaño. Ver <a href="/fundamentos/tamano-de-controles">Tamaño de controles</a>.'],
+    ['btn-xs … btn-xl', 'Tamaño. Ver <a href="fundamentos/tamano-de-controles">Tamaño de controles</a>.'],
     ['btn-square, btn-circle', 'Botón de solo ícono, cuadrado o redondo.'],
     ['btn-disabled', 'Aspecto deshabilitado, para enlaces.'],
     ['btn-primary-light, btn-secondary-light', 'Estilos del equipo de desarrollo. Su hover pasa a <code>bg-primary</code> / <code>bg-secondary</code> (4.25 → 6.79).'],

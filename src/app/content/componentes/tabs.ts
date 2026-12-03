@@ -39,5 +39,5 @@ export const tabs: ComponentDoc = {
     ['tab', 'Cada pestaña o enlace.'],
     ['tab-active', 'Pestaña activa o sección visible.'],
   ],
-  codeNotes: `<p>Las páginas de componentes de este sitio usan el patrón de pestañas ARIA completo; el código está en <code>src/app/ui/doc-tabs/doc-tabs.ts</code> del repositorio. El scroll spy del detalle de curso está en <a href="/patrones/anclas">Anclas y scroll spy</a>.</p>`,
+  codeNotes: `<p>Las páginas de componentes de este sitio usan el patrón de pestañas ARIA completo; el código está en <code>src/app/ui/doc-tabs/doc-tabs.ts</code> del repositorio. El scroll spy del detalle de curso está en <a href="patrones/anclas">Anclas y scroll spy</a>.</p>`,
 };
